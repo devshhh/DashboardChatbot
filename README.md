@@ -1,2 +1,1 @@
-# DashboardChatbot
-A dashboard chatbot integrated within tableau dashboards
+Place Superstore_Question_Answer_Bank.xlsx in the same folder and run: python -m streamlit run app.py
