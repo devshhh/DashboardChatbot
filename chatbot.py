@@ -1,5 +1,5 @@
 import streamlit as st
-from chatbot import ExcelChatbot
+#from chatbot import ExcelChatbot
 
 # =====================================================
 # PAGE CONFIG
